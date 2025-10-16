@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 2rem;
+}
+
+form {
+  max-width: max-content;
+  margin-bottom: 2rem;
+}
+
+label,
+input,
+select,
+button {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+input,
+select {
+  padding: 0.3rem;
+  font-size: 1rem;
+  width: 250px;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#formFeedback {
+  margin-top: 1rem;
+  font-weight: bold;
+}
